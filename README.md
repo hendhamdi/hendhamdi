@@ -37,11 +37,7 @@ Feel free to connect with me if you’re interested in collaboration, sharing kn
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F61?style=flat-square)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F61?style=flat-square)
-![PySpark](https://img.shields.io/badge/PySpark-FF6F61?style=flat-square)
-![Spark NLP](https://img.shields.io/badge/Spark_NLP-FF6F61?style=flat-square)
-![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-FF6F61?style=flat-square)
 ![UI/UX Design](https://img.shields.io/badge/UI/UX_Design-FFB74D?style=flat-square)
-![Open Source Contribution](https://img.shields.io/badge/Open_Source-6A1B9A?style=flat-square)
 
 ---
 ### Thanks for visiting my GitHub! 🚀
