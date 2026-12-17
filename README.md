@@ -33,8 +33,6 @@ Feel free to connect with me if you’re interested in collaboration, sharing kn
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI/CD-007ACC?style=flat-square)
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F61?style=flat-square)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F61?style=flat-square)
 ![UI/UX Design](https://img.shields.io/badge/UI/UX_Design-FFB74D?style=flat-square)
